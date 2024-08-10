@@ -9,5 +9,5 @@ Bifogad manual i pdf-format innehåller nedan kapitel:
 * Använda Lottohistorik
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+[Användarmanual.pdf](https://github.com/user-attachments/files/16569806/Anvandarmanual.pdf)
 
-[Användarmanual.pdf](https://github.com/user-attachments/files/16567946/Anvandarmanual.pdf)
